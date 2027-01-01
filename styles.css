@@ -1,0 +1,26 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: "Arial", sans-serif;
+}
+
+.amiga-container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #3366cc;
+    border: 5px ridge #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
